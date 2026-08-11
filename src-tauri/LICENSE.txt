@@ -1,0 +1,53 @@
+END USER LICENSE AGREEMENT (EULA) FOR MEDFLOW PHARMACY
+
+IMPORTANT - READ CAREFULLY:
+This End User License Agreement ("Agreement") is a legal agreement between you 
+(either an individual or a single entity) and MedFlow ("Licensor") for the 
+software product identified above, which includes computer software and may 
+include associated media, printed materials, and "online" or electronic 
+documentation ("Software").
+
+1. GRANT OF LICENSE.
+Licensor grants you a limited, non-exclusive, non-transferable license to 
+install and use the Software on a single computer or workstation for internal 
+business or personal use.
+
+2. RESTRICTIONS.
+You may not:
+(a) Reverse engineer, decompile, or disassemble the Software.
+(b) Rent, lease, or lend the Software.
+(c) Distribute copies of the Software to third parties.
+(d) Modify, translate, or create derivative works based on the Software.
+
+3. COPYRIGHT AND PROPRIETARY RIGHTS.
+All intellectual property rights in the Software and user documentation are 
+owned by Licensor or its suppliers and are protected by law, including but 
+not limited to copyright, trade secret, and trademark law.
+
+4. DATA PRIVACY.
+The Software operates locally ("offline-first"). Any data you enter is stored 
+locally on your machine. Licensor does not collect, transmit, or process your 
+patient, inventory, or billing data. It is your sole responsibility to ensure 
+backups and security of your local data in accordance with applicable laws.
+
+5. DISCLAIMER OF WARRANTIES.
+THE SOFTWARE IS PROVIDED "AS IS" AND LICENSOR EXPRESSLY DISCLAIMS ANY AND ALL 
+WARRANTIES AND REPRESENTATIONS, WHETHER EXPRESS, IMPLIED, OR STATUTORY, 
+INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, 
+AND NON-INFRINGEMENT.
+
+6. LIMITATION OF LIABILITY.
+IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY CONSEQUENTIAL, INCIDENTAL, 
+INDIRECT, SPECIAL, PUNITIVE, OR OTHER DAMAGES WHATSOEVER (INCLUDING, WITHOUT 
+LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS 
+OF BUSINESS INFORMATION, OR OTHER PECUNIARY LOSS) ARISING OUT OF THE USE OF 
+OR INABILITY TO USE THE SOFTWARE, EVEN IF LICENSOR HAS BEEN ADVISED OF THE 
+POSSIBILITY OF SUCH DAMAGES.
+
+7. TERMINATION.
+This Agreement is effective until terminated. Your rights under this Agreement 
+will terminate automatically without notice from the Licensor if you fail to 
+comply with any term(s) of this Agreement. Upon termination, you must destroy 
+all copies of the Software.
+
+© 2026 MedFlow. All rights reserved.

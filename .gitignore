@@ -1,0 +1,22 @@
+node_modules/
+dist/
+src-tauri/target/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Scratch space: holds real customer data (Vyapar backups, invoice previews).
+tmp/
+*.vyp
+
+# Incremental TypeScript build caches.
+*.tsbuildinfo
+
+# IDE / Agent specific
+.impeccable/
+graphify-out/
+prompt.md

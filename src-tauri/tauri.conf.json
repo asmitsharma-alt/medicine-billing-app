@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "MedFlow Pharmacy",
+  "version": "0.1.0",
+  "identifier": "com.medflow.pharmacy",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "MedFlow Pharmacy",
+        "width": 1360,
+        "height": 850,
+        "minWidth": 960,
+        "minHeight": 650,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' asset: data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi"],
+    "icon": [
+      "icons/icon.ico"
+    ],
+    "publisher": "MedFlow",
+    "category": "Medical",
+    "copyright": "© 2026 MedFlow. All rights reserved.",
+    "shortDescription": "Fast offline pharmacy billing",
+    "longDescription": "Offline-first pharmacy billing, inventory and expiry management.",
+    "licenseFile": "LICENSE.txt",
+    "windows": {
+      "nsis": {
+        "installMode": "both",
+        "languages": ["English"],
+        "displayLanguageSelector": false,
+        "compression": "lzma"
+      },
+      "wix": {}
+    }
+  }
+}
